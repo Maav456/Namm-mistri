@@ -1,0 +1,12 @@
+{
+  "name": "Namma-Mistri",
+  "description": "A rugged construction assistant for rural builders to calculate materials, manage labor diaries, and track site progress in local languages.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "Material Calculation",
+    "Labor Attendance & Wage Management",
+    "Progress Tracking"
+  ]
+}
